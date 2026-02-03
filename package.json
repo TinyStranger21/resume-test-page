@@ -1,0 +1,21 @@
+{
+  "name": "silverwear-website",
+  "version": "1.0.0",
+  "description": "Premium Silverware Brand Website - Elegant, responsive web design",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx http-server -p 8080",
+    "test": "echo \"Static HTML site - no tests required\""
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TinyStranger21/resume-test-page.git"
+  },
+  "keywords": ["silverware", "website", "design", "responsive", "elegant"],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/TinyStranger21/resume-test-page/issues"
+  },
+  "homepage": "https://github.com/TinyStranger21/resume-test-page#readme"
+}
